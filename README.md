@@ -63,7 +63,7 @@ The application follows these steps to provide responses to your questions:
 
 Clone the repository:
 
-`git clone https://github.com/GURPREETKAURJETHRA/Multi-PDFs_ChatApp_AI-Agent.git`
+`git clone https://github.com/Ananthagopi07/multi-pdf-chat-agent.git`
 
 Install the required Python packages:
 
@@ -102,9 +102,3 @@ The application will use conversational AI to provide responses based on the con
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
----
-
-#### **If you like this LLM Project do drop ⭐ to this repo**
-#### Follow me on [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gurpreetkaurjethra/) &nbsp; [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GURPREETKAURJETHRA/)
-
----
